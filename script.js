@@ -251,3 +251,15 @@ btnSort.addEventListener('click', function (e) {
 /////////////////////////////////////////////////
 /////////////////////////////////////////////////
 // LECTURES
+
+const numberMammad = new Intl.NumberFormat('fa-IR').format(56251231232.5435);
+const now = new Date();
+const options = {
+  day: 'numeric',
+  month: 'numeric',
+  year: 'numeric',
+  hour: 'numeric',
+  minute: 'numeric',
+};
+const dateMammad = new Intl.DateTimeFormat('fa-IR', options).format(now);
+console.log(dateMammad);
